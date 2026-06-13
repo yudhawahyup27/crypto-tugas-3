@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Nuxt
+.nuxt/
+.output/
+.nitro/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Firebase Service Account
+*-firebase-adminsdk-*.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache
+.cache/
+.vscode-test/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+coverage/
+
+# Temporary
+tmp/
+temp/

@@ -1,0 +1,28 @@
+{
+  "name": "crypto-tracker-ionic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi Mobile Cryptocurrency Tracker - Praktikum MSIM4401 Universitas Terbuka",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "ionic:serve": "ionic serve",
+    "ionic:build": "ionic build"
+  },
+  "dependencies": {
+    "@ionic/vue": "^8.0.0",
+    "@ionic/vue-router": "^8.0.0",
+    "axios": "^1.6.7",
+    "ionicons": "^7.2.1",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@ionic/cli": "^7.2.0",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.3.3",
+    "vite": "^5.1.3",
+    "vue-tsc": "^2.0.6"
+  }
+}
